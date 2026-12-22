@@ -52,7 +52,16 @@ for (let i = 0; i < prices.length; i++) {
 }
 const averagePrice = totalPrice / prices.length;
 
-console.log(totalPrice, maxPrice, minPrice, averagePrice);
+console.log(
+  "Total Price: ",
+  totalPrice,
+  "Max Price: ",
+  maxPrice,
+  "Min Price: ",
+  minPrice,
+  "Average Price: ",
+  averagePrice,
+);
 if (totalPrice > 150) {
   console.log(
     `10% ფასდაკლება გეკუთვნით, გადასახდელი იქნება: ${totalPrice * 0.9}$`,
@@ -94,7 +103,7 @@ let vowels = "aeiou";
 let vowelsInText = 0;
 
 for (let i = 0; i < text.length; i++) {
-  if (vowels.includes(text[i])) {
+  if (vowels.includes(text[i].toLowerCase())) {
     vowelsInText++;
   }
 }
@@ -155,7 +164,7 @@ let team2 = ["luka", "giorgi", "nino"];
 // რომ luka ორჯერ არ ჩანდეს. დაბეჭდეთ საბოლოო სია.
 
 // ✅ Solution
-console.log(new Set([...team1, ...team2]));
+console.log([...new Set([...team1, ...team2])]);
 
 // 8. ლუწი და კენტი ჯამები
 
